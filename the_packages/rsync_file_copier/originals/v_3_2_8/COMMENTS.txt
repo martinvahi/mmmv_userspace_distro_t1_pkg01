@@ -1,0 +1,9 @@
+
+The
+
+    ./rsync_v_3_2_8.zip
+
+has been obtained on 2026_12_05 by downloading and repacking
+
+    https://github.com/RsyncProject/rsync/archive/refs/tags/v3.2.8.tar.gz
+
